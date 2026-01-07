@@ -1,0 +1,6 @@
+[2026-01-07 14:29:23] - CREATE: Access log created for card C1003. Status: GRANTED.
+[2026-01-07 15:50:49] - DELETE: Access log (ID: 9) for card 127 was deleted.
+[2026-01-07 15:51:37] - DELETE: Access log (ID: 7) for card 121 was deleted.
+[2026-01-07 15:52:38] - DELETE: Access log (ID: 2) for card 122 was deleted.
+[2026-01-07 15:55:47] - CREATE: Access log created for card 3001. Status: GRANTED.
+[2026-01-07 15:56:13] - CREATE: Access log created for card 3002. Status: GRANTED.
